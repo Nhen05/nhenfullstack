@@ -1,0 +1,195 @@
+/* styles.css */
+
+/* Custom variables for beautiful colors */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --light-bg: #f8f9fa;
+    --dark-bg: #343a40;
+    --gradient-primary: linear-gradient(135deg, var(--primary-color), #0056b3);
+    --gradient-secondary: linear-gradient(135deg, #6c757d, #495057);
+}
+
+/* Hero section with overlay */
+.hero {
+    min-height: 100vh;
+    position: relative;
+
+}
+
+.hero-overlay {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 100vh; /* Đảm bảo overlay full height của hero */
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 123, 255, 0.5); /* Giảm opacity để sáng hơn, đẹp hơn */
+    z-index: 1;
+}
+
+.hero-overlay > * {
+    position: relative;
+    z-index: 2;
+    flex-grow: 1; /* Giúp nội dung fill không gian tốt hơn */
+}
+
+.carousel-fade .carousel-item {
+    transition: opacity 0.6s ease-in-out;
+}
+
+/* Style cho carousel controls để nổi bật */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+}
+
+/* Fade-in animation for scroll into view */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom card styles */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Stats section */
+#stats h3 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+/* Testimonials - Sửa selector invalid */
+.testimonials .card {
+    background: linear-gradient(135deg, #fff, #f8f9fa);
+}
+
+.stars {
+    font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+        padding-top: 120px; /* Tăng thêm cho mobile để tránh cắt khi nav collapsed */
+        padding-top: calc(120px + env(safe-area-inset-top)); /* Linh hoạt với notch mobile */
+    }
+    
+    .hero .col-lg-6:first-child {
+        order: 2;
+    }
+    
+    .hero .col-lg-6:last-child {
+        order: 1;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-overlay {
+        height: auto;
+        min-height: 80vh; /* Giảm min-height mobile để không quá dài */
+    }
+    
+    .display-3 {
+        font-size: 2.5rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .display-5 {
+        font-size: 1.75rem;
+    }
+    
+    #stats h3 {
+        font-size: 2rem;
+    }
+
+    /* Ẩn parallax hoàn toàn mobile để tránh lag/clip */
+    .hero-overlay {
+        background-attachment: scroll !important;
+    }
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Nav active state */
+.nav-link.active {
+    color: #fff !important;
+    font-weight: bold;
+}
+
+/* Footer enhancements */
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Additional beauty: Parallax effect simulation for hero - chỉ desktop */
+@media (min-width: 992px) {
+    .hero-overlay {
+        background-attachment: fixed;
+    }
+}
+
+/* Button enhancements */
+.btn {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Icon sizes and colors */
+.bi {
+    color: var(--primary-color);
+}

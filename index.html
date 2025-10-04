@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiết Kế Website & Code Phần Mềm Chuyên Nghiệp</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-code me-2"></i>Nhen FullStack
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Trang Chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Dịch Vụ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Sản Phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Đánh Giá</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Về Chúng Tôi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Liên Hệ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-overlay d-flex align-items-center text-white"
+                        style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold mb-4">Thiết Kế Website & Code Phần Mềm Chuyên Nghiệp
+                                    </h1>
+                                    <p class="lead mb-4">Chúng tôi mang đến giải pháp thiết kế website hiện đại và code
+                                        phần mềm đồ án chất lượng cao, giúp doanh nghiệp của bạn nổi bật và thành công
+                                        trong kỷ nguyên số.</p>
+                                    <a href="#services" class="btn btn-light btn-lg px-4 me-3">Khám Phá Dịch Vụ</a>
+                                    <a href="#portfolio" class="btn btn-outline-light btn-lg px-4">Xem Sản Phẩm</a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="text-center">
+                                        <i class="bi bi-laptop display-1 opacity-75 mb-3"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-overlay d-flex align-items-center text-white"
+                        style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold mb-4">Giải Pháp Phần Mềm Tùy Chỉnh</h1>
+                                    <p class="lead mb-4">Từ đồ án sinh viên đến dự án doanh nghiệp lớn, chúng tôi code
+                                        phần mềm tối ưu, bảo mật và dễ mở rộng với các công nghệ hàng đầu thế giới.</p>
+                                    <a href="#services" class="btn btn-light btn-lg px-4 me-3">Bắt Đầu Dự Án</a>
+                                    <a href="#contact" class="btn btn-outline-light btn-lg px-4">Tư Vấn Miễn Phí</a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="text-center">
+                                        <i class="bi bi-code-slash display-1 opacity-75 mb-3"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-overlay d-flex align-items-center text-white"
+                        style="background-image: url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+                        <div class="container">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold mb-4">Hỗ Trợ & Bảo Trì Liên Tục</h1>
+                                    <p class="lead mb-4">Đảm bảo hệ thống của bạn luôn hoạt động mượt mà với dịch vụ bảo
+                                        trì chuyên sâu, cập nhật tính năng mới và hỗ trợ kỹ thuật 24/7.</p>
+                                    <a href="#about" class="btn btn-light btn-lg px-4 me-3">Về Chúng Tôi</a>
+                                    <a href="#contact" class="btn btn-outline-light btn-lg px-4">Liên Hệ Ngay</a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="text-center">
+                                        <i class="bi bi-gear-fill display-1 opacity-75 mb-3"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <i class="bi bi-briefcase display-4 text-primary mb-3"></i>
+                    <h2 class="display-5 fw-bold text-primary mb-3">Dịch Vụ Của Chúng Tôi</h2>
+                    <p class="lead">Chúng tôi chuyên cung cấp các dịch vụ thiết kế và phát triển phần mềm với công nghệ
+                        tiên tiến nhất, đảm bảo hiệu suất cao, bảo mật tuyệt đối và trải nghiệm người dùng xuất sắc. Với
+                        đội ngũ hơn 20 chuyên gia, chúng tôi đã hỗ trợ hàng trăm khách hàng từ startup đến doanh nghiệp
+                        lớn.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm fade-in">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Thiết Kế Website</h5>
+                            <p class="card-text">Tạo website responsive, đẹp mắt với Bootstrap, Tailwind và các
+                                framework hiện đại. Tối ưu SEO, tốc độ tải nhanh chóng, tích hợp CMS như WordPress hoặc
+                                custom backend. Chúng tôi tập trung vào thiết kế UI/UX thân thiện, giúp tăng tỷ lệ
+                                chuyển đổi lên đến 40%.</p>
+                            <ul class="list-unstyled mt-3">
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Responsive Design</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>SEO Optimized</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Custom Themes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm fade-in">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Code Phần Mềm Đồ Án</h5>
+                            <p class="card-text">Nhận code đồ án sinh viên, dự án phần mềm tùy chỉnh với Python, Java,
+                                React, Node.js và nhiều ngôn ngữ khác. Chúng tôi đảm bảo code sạch, dễ bảo trì và đạt
+                                yêu cầu học thuật cao, giúp bạn tiết kiệm thời gian và đạt điểm số xuất sắc.</p>
+                            <ul class="list-unstyled mt-3">
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Full Documentation</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Testing Included</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Multiple Languages</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm fade-in">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-cogs fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Bảo Trì & Hỗ Trợ</h5>
+                            <p class="card-text">Dịch vụ bảo trì website và phần mềm toàn diện, cập nhật tính năng mới,
+                                sửa lỗi nhanh chóng và giám sát hệ thống 24/7. Với gói hỗ trợ linh hoạt, chúng tôi giúp
+                                doanh nghiệp của bạn tránh downtime và tối ưu chi phí vận hành.</p>
+                            <ul class="list-unstyled mt-3">
+                                <li><i class="bi bi-check-lg text-success me-2"></i>24/7 Monitoring</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Regular Updates</li>
+                                <li><i class="bi bi-check-lg text-success me-2"></i>Priority Support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <i class="bi bi-award display-4 opacity-75 mb-3"></i>
+                    <h3 class="display-4 fw-bold">150+</h3>
+                    <p class="lead">Dự Án Hoàn Thành</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-people display-4 opacity-75 mb-3"></i>
+                    <h3 class="display-4 fw-bold">50+</h3>
+                    <p class="lead">Khách Hàng Hài Lòng</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-clock-history display-4 opacity-75 mb-3"></i>
+                    <h3 class="display-4 fw-bold">5+</h3>
+                    <p class="lead">Năm Kinh Nghiệm</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-star-fill display-4 opacity-75 mb-3"></i>
+                    <h3 class="display-4 fw-bold">98%</h3>
+                    <p class="lead">Tỷ Lệ Thành Công</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Slider -->
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <i class="bi bi-images display-4 text-primary mb-3"></i>
+                    <h2 class="display-5 fw-bold text-primary mb-3">Sản Phẩm Nổi Bật</h2>
+                    <p class="lead">Khám phá một số dự án tiêu biểu chúng tôi đã thực hiện, từ thiết kế website thương
+                        mại điện tử đến ứng dụng quản lý phức tạp. Mỗi dự án đều được xây dựng với sự chú trọng đến chi
+                        tiết, hiệu suất và sự hài lòng của khách hàng.</p>
+                </div>
+            </div>
+            <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <!-- Project 1 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 1">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Website Thương Mại Điện Tử</h5>
+                                        <p class="card-text">Thiết kế responsive với tích hợp giỏ hàng, thanh toán trực
+                                            tuyến và quản lý kho hàng. Sử dụng React và Node.js để đảm bảo tốc độ tải
+                                            dưới 2 giây.</p>
+                                        <p class="fw-bold text-success">Giá: 1.000.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 20 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 2 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 2">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Đồ Án Quản Lý Sinh Viên</h5>
+                                        <p class="card-text">Ứng dụng web code bằng Python Flask và MySQL, quản lý dữ
+                                            liệu sinh viên, điểm số và lịch học hiệu quả. Hỗ trợ báo cáo tự động và tích
+                                            hợp API.</p>
+                                        <p class="fw-bold text-success">Giá: 2.500.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 10 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 3 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 3">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Ứng Dụng Mobile</h5>
+                                        <p class="card-text">Phát triển app hybrid với React Native cho iOS và Android,
+                                            tích hợp push notifications và offline mode. Đã triển khai cho hơn 10.000
+                                            người dùng.</p>
+                                        <p class="fw-bold text-success">Giá: 1.200.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 25 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <!-- Project 4 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 4">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Hệ Thống CRM Tùy Chỉnh</h5>
+                                        <p class="card-text">Xây dựng CRM với Laravel và Vue.js, quản lý khách hàng, bán
+                                            hàng và báo cáo analytics thời gian thực.</p>
+                                        <p class="fw-bold text-success">Giá: 2.000.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 30 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 5 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 5">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Website Portfolio Cá Nhân</h5>
+                                        <p class="card-text">Thiết kế minimalist với animation CSS, tích hợp blog và
+                                            contact form, tối ưu cho freelancer.</p>
+                                        <p class="fw-bold text-success">Giá: 500.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 7 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 6 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden fade-in">
+                                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                        class="card-img-top" alt="Project 6">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-bold">Ứng Dụng Quản Lý Kho</h5>
+                                        <p class="card-text">Phần mềm desktop với Electron và SQLite, theo dõi hàng tồn
+                                            kho và cảnh báo tự động.</p>
+                                        <p class="fw-bold text-success">Giá: 900.000 VNĐ</p>
+                                        <p class="text-muted">Thời gian hoàn thành: 12 ngày</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <i class="bi bi-chat-quote display-4 text-primary mb-3"></i>
+                    <h2 class="display-5 fw-bold text-primary mb-3">Đánh Giá Từ Khách Hàng</h2>
+                    <p class="lead">Chúng tôi tự hào với những phản hồi tích cực từ khách hàng. Đây là minh chứng cho
+                        chất lượng dịch vụ và sự cam kết của đội ngũ WebCode Pro.</p>
+                </div>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body text-center p-5">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                            class="rounded-circle mx-auto mb-3" width="80" alt="Client 1">
+                                        <p class="lead mb-4">"Dịch vụ thiết kế website của WebCode Pro vượt mong đợi.
+                                            Website của chúng tôi tăng traffic 200% chỉ sau 3 tháng!"</p>
+                                        <h6 class="fw-bold text-primary">Nguyễn Văn A - CEO, TechStart</h6>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body text-center p-5">
+                                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                            class="rounded-circle mx-auto mb-3" width="80" alt="Client 2">
+                                        <p class="lead mb-4">"Code đồ án nhanh chóng và chuyên nghiệp. Giảng viên chấm
+                                            điểm cao nhất lớp nhờ tài liệu chi tiết."</p>
+                                        <h6 class="fw-bold text-primary">Trần Thị B - Sinh Viên ĐH Bách Khoa</h6>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm">
+                                    <div class="card-body text-center p-5">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                            class="rounded-circle mx-auto mb-3" width="80" alt="Client 3">
+                                        <p class="lead mb-4">"Hỗ trợ bảo trì tuyệt vời, hệ thống luôn ổn định. Đội ngũ
+                                            phản hồi nhanh và giải quyết vấn đề hiệu quả."</p>
+                                        <h6 class="fw-bold text-primary">Lê Văn C - CTO, BizSoft</h6>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="About Image" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <i class="bi bi-building display-4 text-primary mb-3 d-block"></i>
+                    <h2 class="display-5 fw-bold text-primary mb-4">Về Chúng Tôi</h2>
+                    <p class="lead mb-4">Với hơn 5 năm kinh nghiệm trong lĩnh vực thiết kế website và phát triển phần
+                        mềm, WebCode Pro đã trở thành đối tác đáng tin cậy cho hơn 50 doanh nghiệp và hàng trăm sinh
+                        viên trên toàn quốc. Chúng tôi không chỉ code và thiết kế, mà còn tư vấn chiến lược số hóa để
+                        giúp bạn phát triển bền vững.</p>
+                    <p class="mb-4">Đội ngũ kỹ sư giàu kinh nghiệm, tốt nghiệp từ các trường đại học hàng đầu, luôn cập
+                        nhật xu hướng công nghệ mới nhất như AI, Blockchain và Cloud Computing. Chúng tôi cam kết chất
+                        lượng với quy trình làm việc Agile, đảm bảo dự án hoàn thành đúng hạn và vượt kỳ vọng.</p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span class="fw-bold">Chuyên Nghiệp & Uy Tín</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span class="fw-bold">Hỗ Trợ 24/7</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span class="fw-bold">Bảo Mật Cao Cấp</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span class="fw-bold">Giá Cả Rẻ Nhất</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <i class="bi bi-envelope display-4 text-primary mb-3"></i>
+                    <h2 class="display-5 fw-bold text-primary mb-3">Liên Hệ Với Chúng Tôi</h2>
+                    <p class="lead">Hãy liên hệ ngay hôm nay để nhận tư vấn miễn phí về dự án của bạn. Đội ngũ chuyên
+                        gia của chúng tôi sẽ hỗ trợ bạn từ A đến Z, đảm bảo ý tưởng của bạn trở thành hiện thực.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-md-4 text-center fade-in">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                            <h5 class="fw-bold">Địa Chỉ</h5>
+                            <p>Thành Phố Buôn Ma THuột, Đak Lak, Việt Nam</p>
+                        </div>
+                        <div class="col-md-4 text-center fade-in">
+                            <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                            <h5 class="fw-bold">Số Điện Thoại</h5>
+                            <p>+84 123 456 789<br>+84 987 654 321</p>
+                        </div>
+                        <div class="col-md-4 text-center fade-in">
+                            <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                            <h5 class="fw-bold">Email</h5>
+                            <p>hennrynhut05@gmail.com<br>listream843.maloc@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 Nhen Dev FullStack. Tất cả quyền được bảo lưu. | <a href="#privacy"
+                    class="text-white-50">Chính Sách Bảo Mật</a> | <a href="#terms" class="text-white-50">Điều Khoản
+                    Dịch Vụ</a></p>
+            <div class="mt-3">
+                <a href="#" class="text-white-50 me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white-50 me-3"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white-50 me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
